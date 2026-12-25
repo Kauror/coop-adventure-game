@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "id": "test-arena",
+  "nameKey": "region.testArena.name",
+  "sceneModel": "arena",
+  "legend": {
+    ".": {
+      "walkable": true,
+      "elevation": 0,
+      "terrain": "flagstone-teal"
+    },
+    "r": {
+      "walkable": true,
+      "elevation": 0.2,
+      "terrain": "rim"
+    },
+    "g": {
+      "walkable": true,
+      "elevation": 0.4,
+      "terrain": "stone"
+    },
+    "#": {
+      "walkable": false,
+      "elevation": 0.4,
+      "terrain": "wall"
+    },
+    "o": {
+      "walkable": false,
+      "elevation": 0,
+      "terrain": "stone-broken"
+    }
+  },
+  "rows": [
+    "##########################",
+    "##########################",
+    "##gggggggggggggggg##gggg##",
+    "##ggg###gggg#gg##g###ggg##",
+    "##ggg#####ggrrg##ggggggg##",
+    "##gggggg#r......rgg#gggg##",
+    "##ggg#gr..........r##ggg##",
+    "####g##............rgggg##",
+    "####gg..............gggg##",
+    "###ggr..............rggg##",
+    "###gg................ggg##",
+    "##ggg................gg###",
+    "##ggr................rgg##",
+    "##ggr................rgg##",
+    "##ggg................gg###",
+    "###gg................ggg##",
+    "##gggr..............rggg##",
+    "###ggg..............gggg##",
+    "##gg##r............rgggg##",
+    "##gg##gr..........r##ggg##",
+    "##ggg#gggr......rgg#gggg##",
+    "##gg##g##ggg#rgg#ggggggg##",
+    "##gg###g#gg##ggg#gg###gg##",
+    "##gggg#ggggggggggggggggg##",
+    "##########################",
+    "##########################"
+  ],
+  "objects": [
+    {
+      "id": "spawn-player",
+      "type": "player-spawn",
+      "tile": {
+        "col": 22,
+        "row": 13
+      }
+    },
+    {
+      "id": "spawn-enemy-near",
+      "type": "enemy-spawn",
+      "tile": {
+        "col": 10,
+        "row": 11
+      }
+    },
+    {
+      "id": "spawn-enemy-far",
+      "type": "enemy-spawn",
+      "tile": {
+        "col": 17,
+        "row": 8
+      }
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "id": "wave-arena",
+  "nameKey": "region.waveArena.name",
+  "legend": {
+    ".": {
+      "walkable": true,
+      "elevation": 0,
+      "terrain": "floor"
+    },
+    "o": {
+      "walkable": true,
+      "elevation": 0,
+      "terrain": "platform"
+    },
+    "#": {
+      "walkable": false,
+      "elevation": 0,
+      "terrain": "wall"
+    }
+  },
+  "rows": [
+    "####################################",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#...............oooo...............#",
+    "#..............oooooo..............#",
+    "#..............oooooo..............#",
+    "#..............oooooo..............#",
+    "#..............oooooo..............#",
+    "#...............oooo...............#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "#..................................#",
+    "####################################"
+  ],
+  "objects": [
+    {
+      "id": "spawn-player",
+      "type": "player-spawn",
+      "tile": {
+        "col": 18,
+        "row": 24
+      }
+    },
+    {
+      "id": "spawn-north-1",
+      "type": "enemy-spawn",
+      "gate": "north",
+      "tile": {
+        "col": 16,
+        "row": 2
+      }
+    },
+    {
+      "id": "spawn-north-2",
+      "type": "enemy-spawn",
+      "gate": "north",
+      "tile": {
+        "col": 18,
+        "row": 2
+      }
+    },
+    {
+      "id": "spawn-north-3",
+      "type": "enemy-spawn",
+      "gate": "north",
+      "tile": {
+        "col": 20,
+        "row": 2
+      }
+    },
+    {
+      "id": "spawn-south-1",
+      "type": "enemy-spawn",
+      "gate": "south",
+      "tile": {
+        "col": 16,
+        "row": 25
+      }
+    },
+    {
+      "id": "spawn-south-2",
+      "type": "enemy-spawn",
+      "gate": "south",
+      "tile": {
+        "col": 18,
+        "row": 25
+      }
+    },
+    {
+      "id": "spawn-south-3",
+      "type": "enemy-spawn",
+      "gate": "south",
+      "tile": {
+        "col": 20,
+        "row": 25
+      }
+    },
+    {
+      "id": "spawn-west-1",
+      "type": "enemy-spawn",
+      "gate": "west",
+      "tile": {
+        "col": 2,
+        "row": 12
+      }
+    },
+    {
+      "id": "spawn-west-2",
+      "type": "enemy-spawn",
+      "gate": "west",
+      "tile": {
+        "col": 2,
+        "row": 14
+      }
+    },
+    {
+      "id": "spawn-west-3",
+      "type": "enemy-spawn",
+      "gate": "west",
+      "tile": {
+        "col": 2,
+        "row": 16
+      }
+    },
+    {
+      "id": "spawn-east-1",
+      "type": "enemy-spawn",
+      "gate": "east",
+      "tile": {
+        "col": 33,
+        "row": 12
+      }
+    },
+    {
+      "id": "spawn-east-2",
+      "type": "enemy-spawn",
+      "gate": "east",
+      "tile": {
+        "col": 33,
+        "row": 14
+      }
+    },
+    {
+      "id": "spawn-east-3",
+      "type": "enemy-spawn",
+      "gate": "east",
+      "tile": {
+        "col": 33,
+        "row": 16
+      }
+    },
+    {
+      "id": "gate-north",
+      "type": "prop",
+      "model": "gate-arch",
+      "rotationDegrees": 180,
+      "tile": {
+        "col": 18,
+        "row": 0
+      }
+    },
+    {
+      "id": "gate-south",
+      "type": "prop",
+      "model": "gate-arch",
+      "rotationDegrees": 0,
+      "tile": {
+        "col": 18,
+        "row": 27
+      }
+    },
+    {
+      "id": "gate-west",
+      "type": "prop",
+      "model": "gate-arch",
+      "rotationDegrees": 90,
+      "tile": {
+        "col": 0,
+        "row": 14
+      }
+    },
+    {
+      "id": "gate-east",
+      "type": "prop",
+      "model": "gate-arch",
+      "rotationDegrees": 270,
+      "tile": {
+        "col": 35,
+        "row": 14
+      }
+    },
+    {
+      "id": "landmark-brazier",
+      "type": "prop",
+      "model": "brazier",
+      "rotationDegrees": 0,
+      "tile": {
+        "col": 18,
+        "row": 14
+      }
+    },
+    {
+      "id": "ruin-nw",
+      "type": "prop",
+      "model": "fallen-column",
+      "rotationDegrees": 35,
+      "tile": {
+        "col": 7,
+        "row": 6
+      }
+    },
+    {
+      "id": "ruin-ne",
+      "type": "prop",
+      "model": "pillar-stump",
+      "rotationDegrees": 0,
+      "tile": {
+        "col": 28,
+        "row": 6
+      }
+    },
+    {
+      "id": "ruin-se",
+      "type": "prop",
+      "model": "weapon-rack",
+      "rotationDegrees": 200,
+      "tile": {
+        "col": 28,
+        "row": 21
+      }
+    },
+    {
+      "id": "ruin-sw",
+      "type": "prop",
+      "model": "crate",
+      "rotationDegrees": 15,
+      "tile": {
+        "col": 7,
+        "row": 21
+      }
+    },
+    {
+      "id": "ruin-sw-2",
+      "type": "prop",
+      "model": "pillar-stump",
+      "rotationDegrees": 0,
+      "tile": {
+        "col": 9,
+        "row": 22
+      }
+    }
+  ]
+}

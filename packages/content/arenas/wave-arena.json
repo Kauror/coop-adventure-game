@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "wave-arena",
+  "preparationSeconds": 5,
+  "betweenWavesSeconds": 8,
+  "defeatPauseSeconds": 2.5,
+  "waves": [
+    { "enemyCount": 1, "gates": ["north"], "spawnIntervalSeconds": 3, "maxConcurrent": null },
+    {
+      "enemyCount": 2,
+      "gates": ["north", "east"],
+      "spawnIntervalSeconds": 2.5,
+      "maxConcurrent": null
+    },
+    {
+      "enemyCount": 3,
+      "gates": ["east", "west"],
+      "spawnIntervalSeconds": 2.2,
+      "maxConcurrent": null
+    },
+    {
+      "enemyCount": 4,
+      "gates": ["north", "east", "south", "west"],
+      "spawnIntervalSeconds": 1.8,
+      "maxConcurrent": 3
+    },
+    {
+      "enemyCount": 5,
+      "gates": ["north", "east", "south", "west"],
+      "spawnIntervalSeconds": 1.3,
+      "maxConcurrent": 3
+    }
+  ]
+}
